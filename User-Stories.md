@@ -21,6 +21,19 @@ As a user, after I enter my credentials and click the log in button, if the subm
 
 As a user, after a successful login I am redirected to the restaurants page with a profile button in the top right corner instead of Log in / Log out buttons
 
+## Landing page
+
+As a non-logged-in user, I want to be directed to the landing page when I open the app or visit the website.
+- Upon accessing the app, I should see a clean and inviting landing page.
+- The landing page prominently displays two main options:
+  - “Log In”: This button allows me to log in if I already have an account.
+  - “Sign Up”: This button directs me to the registration process if I’m a new user.
+- There should be minimal distractions on the landing page to encourage users to choose between logging in or signing up.
+
+As a non-logged-in user, I want a clear navigation path from the landing page.
+- If I click the “Log In” button, I should be taken to the login screen.
+- If I click the “Sign Up” button, I should be directed to the registration screen.
+
 ## Profile
 
 As a logged-in user, I want to see a user profile dropdown button in the top right corner of the app. The dropdown button should be clearly visible and labeled as an user icon or profile picture of the current user. 
