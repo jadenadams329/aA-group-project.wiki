@@ -100,7 +100,6 @@ As a logged in user, I want to be able to update a review I've written
 As a user, I want to be able to delete a review I've written. (from profile section???)
 - Delete Review should pops up a modal with a msg to confirm the deletion and two buttons for the user to confirm.
 
-
 ## Menu
 As a user, when I click on a restaurant I want to see the different categories of food in that restaurants menu.(ie sweets,seafood,chicken, ect)
 
@@ -111,6 +110,10 @@ As a user, when looking at menu items I want to see a picture of the item, a des
 As a user, if I own a restaurant I want to see a link to add an item to my menu
 
 As a user when I click the link to add an item to my menu I want to see a form that has a name,description,price field and a field to add a picture with a create button on the bottom.
+
+As a user, When i click the create button and the creation is unsuccessful I receive an error indicating what fields of the form are missing or need to be changed.
+
+As a user, when i click the create button and it is successful i am directed to my new restaurants page.
 
 As a user when I create a menu item I will be redirected to my restaurants page where I can see the new item on the menu.
 
