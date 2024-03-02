@@ -1,6 +1,6 @@
 # User Stories
 
-## Landing page/Sign Up/Log In
+## Landing page
 
 As a non-logged-in user, I want to be directed to the landing page when I open the app or visit the website.
 -  Upon accessing the app, I should see a clean and inviting landing page.
@@ -8,6 +8,8 @@ As a non-logged-in user, I want to be directed to the landing page when I open t
   - “Log In”: This button allows me to log in if I already have an account.
   - “Sign Up”: This button directs me to the registration process if I’m a new user.
 - There should be minimal distractions on the landing page to encourage users to choose between logging in or signing up.
+
+## Sign Up/Log In
 
 As a user, when I click the “Sign Up” button, I want to see the sign-up form with the correct fields and a submit button.
 - The sign-up form includes fields for:
