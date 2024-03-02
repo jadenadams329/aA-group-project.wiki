@@ -75,3 +75,60 @@ As a user, I want to be able to write a review for a specific restaurant
 As a user, I want to be able to update a review I've written
 
 As a user, I want to be able to delete a review I've written
+
+## Menu
+As a user, when I click on a restaurant I want to see the different categories of food in that restaurants menu.(ie sweets,seafood,chicken, ect)
+
+As a user when i place my cursor over all clickable items on the page the cursor changes to a pointer.
+
+As a user, when looking at menu items I want to see a picture of the item, a description and a price of the item
+
+As a user, if I own a restaurant I want to see a link to add an item to my menu
+
+As a user when I click the link to add an item to my menu I want to see a form that has a name,description,price field and a field to add a picture with a create button on the bottom.
+
+As a user when I create a menu item I will be redirected to my restaurants page where I can see the new item on the menu.
+
+As a user if I am the owner of a restaurant I want to see a link at the bottom of each menu item that says "delete" or "remove"
+
+As a user when I select the delete or remove link I want to see a modal pop up asking im im sure I would like to remove *item name* from my menu with a yes and a cancel button.
+
+As a user, if I select the cancel button the modal will close with no change to the menu.
+
+As a user, if I select yes I want to be redirected back to the restaurant page where I can see the menu item has been removed.
+
+
+
+## Cart
+As a user, I should see a cart button at the top of the page that displays "0 items" next to "cart" when there are no items in my cart.
+
+As a user, I should be able to look at a restaurant menu and click a "plus" button
+
+As a user, when I click the "plus" button it should add that item to my cart.
+
+As a user, when I add items to my cart the cart button at the top should show how may items are in the cart at that time.
+
+As a user, when I click on the cart button I should see a drop down that lists all the current items in my cart and the name of the restaurant at the top of the drop down, a textarea to place special instructions for the order and,  a subtotal listed at the bottom and a "checkout" button and an "add items" button.
+
+As a user, if i click the text area for special delivery instructions it opens a modal with a textarea to enter instructions in, underneath that is the statement "You may be charged for extras" and, a save button at the bottom of the modal
+
+As a user if I press the "add items" button the cart menu is minimized and I ca
+n add more items from the restaurant.
+
+As a user, if I click the name of the restaurant in the dropdown menu I am redirected to the restaurants menu page.
+
+As a user, when I press the "checkout" button I am brought to a page that shows my entire cart , my delivery address, any delivery instructions,an estimated delivery time-frame, a place to input my payment information, a place to add a tip to my order, and my final total with a "place order" button.
+
+As a user, when I click on the cart button I should see an indicator of how many of each item I have in my cart.
+
+As a user, when I press the "minus" button or the down arrow button it will decrement the number of that item by 1.
+
+As a user if I only have 1 of an item then when i press the drop down i can select the trashcan icon to remove the item from my cart.
+
+As a user, when I press the "plus" button or the up arrow button it will increment the number of that item by 1.
+
+As a user if I go to a different restaurants menu page and add an item from there and I have items already in my cart from another restaurant I receive a pop up with a prompt stating "You currently have items from another location in your cart, would you like to continue that order or start over with this location." and a "Continue Previous Order" button and a "Start New Order" button.
+
+As a user if I press the continue previous order button I will be redirected back to the restaurant I was previously ordering from.
+
+As a user if I press the start new order button all items previously in my cart are removed and the new item I added appears in my cart with the new restaurant.
