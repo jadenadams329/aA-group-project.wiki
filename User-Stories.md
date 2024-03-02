@@ -1,5 +1,3 @@
-# User Stories
-
 ## Landing page
 
 As a non-logged-in user, I want to be directed to the landing page when I open the app or visit the website.
