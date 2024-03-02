@@ -11,12 +11,12 @@ As a non-logged-in user, I want to be directed to the landing page when I open t
 
 As a user, when I click the “Sign Up” button, I want to see the sign-up form with the correct fields and a submit button.
 - The sign-up form includes fields for:
- - Username
- - Password
- - Email
- - Phone number
- - Address
- - Name
+  - Username
+  - Password
+  - Email
+  - Phone number
+  - Address
+  - Name
 - If I leave any of the fields blank or submit returns any validation errors, the form returns an error stating the specific field is required/what error happened.
 - After successful account creation, I want to be redirected to the restaurants page.
 
