@@ -55,26 +55,38 @@ As a logged-in user, I want the option to delete my account if needed.
 - If I cancel, the deletion process should be aborted, and I remain logged in.
 
 ## User Restaurants
-As a user, I want to be able to see all of the restaurants that I've created so I can easily manage them
+As a Logged in user, I want to be able to see all of the restaurants that I've created. (from the profile section directing to a specific page??)
 
-As a user, I want to be able to create restaurants so that my restaurant can sell its menu items
+As a Logged in user, I want to be able to create restaurants so that my restaurant can sell its menu items.
 
-As a user, I want to be able to update restaurants I've created so I can keep them up to date
+As a Logged in user, I should see a create restaurant button at the top of page.
+- Clicking the create restaurant button should direct me to a form and input name, full address, description, a picture/logo of the restaurant and a create restaurant button at the bottom of the form.
+- When submitting the create restaurant form, if any of the fields were left blank the form will return an error stating the specific field is required
 
-As a user, I want to be able to delete restaurants I've created so that I can make sure that restaurant isn't taking online orders anymore
+As a Logged in user, I want to be able to update restaurants I've created so I can keep them up to date. (from the profile section listed at my restaurants and will direct to a page listing the restaurants with update/delete button)
+- Clicking the update restaurant button should direct me to form with prefilled restaurant's information. Revise name, full address, description, a picture/logo of the restaurant and an update restaurant button at the bottom of the form.
 
-As a user, I want to be able to see a list of all restaurants so I can choose which restaurant to order from
+As a user, I want to be able to delete restaurants I've created so that I can make sure that restaurant isn't taking online orders anymore.
+- Delete restaurant should pops up a modal with a msg to confirm the deletion and two buttons for the user to confirm.
 
-As a user, I want to be able to see the menu items of a restaurant so I can choose which items to order
+As a user, I want to be able to see a list of all restaurants so I can choose which restaurant to order from.
+- The list of all restaurants should include the picture of the restaurant, name, and rating.
 
 ## Reviews
-As a user, I want to view all reviews for a specific restaurant
+As a user, I want to view all reviews for a specific restaurant.
+- The reviews listed should include a username, the review, and the date of the review.
 
-As a user, I want to be able to write a review for a specific restaurant
+As a logged in user, I want to be able to write a review for a specific restaurant.
+- If a logged in user has never submit a review for a specific restaurant, the user should see a submit review button on the restaurant page.
+- By clicking the submit review button, a modal should pops up with the name and logo of the restaurant, a text area, star ratings, and submit button to create the review.
 
-As a user, I want to be able to update a review I've written
+As a logged in user, I want to be able to update a review I've written
+- if a review on the review list belongs to the user, the user should see an update review button next to the review.
+- By clicking the update review button, a modal should pops up with the name and logo of the restaurant, a previous review at the text area, star ratings, and update review button to update the review.
 
-As a user, I want to be able to delete a review I've written
+As a user, I want to be able to delete a review I've written. (from profile section???)
+- Delete Review should pops up a modal with a msg to confirm the deletion and two buttons for the user to confirm.
+
 
 ## Menu
 As a user, when I click on a restaurant I want to see the different categories of food in that restaurants menu.(ie sweets,seafood,chicken, ect)
