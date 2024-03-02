@@ -29,14 +29,14 @@ As a user, when I click the “Log In” button, I want to see the login form.
 ## Logout
 As a logged-in user, I want to log out of my profile by following these steps:
 1. Click Profile Dropdown Button:
-  * In the top right corner of the app, I see a profile dropdown button (represented by a user icon or profile picture).
-  * When I click this button, a dropdown menu appears.
+   * In the top right corner of the app, I see a profile dropdown button (represented by a user icon or profile picture).
+   * When I click this button, a dropdown menu appears.
 2. Select Logout:
-  * From the dropdown menu, I choose the “Logout” option.
-  * A confirmation prompt appears, asking if I want to log out.
+   * From the dropdown menu, I choose the “Logout” option.
+   * A confirmation prompt appears, asking if I want to log out.
 3. Confirm Logout:
-  * If I select “Yes” to confirm, I am logged out of my profile.
-  * After logout, I am automatically redirected to the landing page.
+   * If I select “Yes” to confirm, I am logged out of my profile.
+   * After logout, I am automatically redirected to the landing page.
 
 ## Profile
 
