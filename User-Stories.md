@@ -1,38 +1,30 @@
 # User Stories
 
-## User
-As an not logged in user, when I navigate to the site I land on the home page and I want to see a Log in and Sign up button
-
-As a user, when I click the sign up button I want to be able to see the sign up form with the correct fields/button
-
-As a user, when the sign up form pops up I want to be able to enter in my username, password, email, phone number, address and name
-
-As a user, if I leave any of the fields blank the form will return an error stating the specific field is required
-
-As a user, if for whatever the reason the submission fails, I will receive an error for the corresponding field stating what the error is
-
-As a user, after a successful account creation, I want to be redirected to the restaurants page
-
-As a user, when I click the Log in button I want to be able to see the Log in form
-
-As a user, when the Log in form opens I want to see two inputs for username/email and password with a Log in button
-
-As a user, after I enter my credentials and click the log in button, if the submission fails I will recieve an error "Incorrect Credentials"
-
-As a user, after a successful login I am redirected to the restaurants page with a profile button in the top right corner instead of Log in / Log out buttons
-
-## Landing page
+## Landing page/Sign Up/Log In
 
 As a non-logged-in user, I want to be directed to the landing page when I open the app or visit the website.
-- Upon accessing the app, I should see a clean and inviting landing page.
+-  Upon accessing the app, I should see a clean and inviting landing page.
 - The landing page prominently displays two main options:
   - “Log In”: This button allows me to log in if I already have an account.
   - “Sign Up”: This button directs me to the registration process if I’m a new user.
 - There should be minimal distractions on the landing page to encourage users to choose between logging in or signing up.
 
-As a non-logged-in user, I want a clear navigation path from the landing page.
-- If I click the “Log In” button, I should be taken to the login screen.
-- If I click the “Sign Up” button, I should be directed to the registration screen.
+As a user, when I click the “Sign Up” button, I want to see the sign-up form with the correct fields and a submit button.
+- The sign-up form includes fields for:
+ - Username
+ - Password
+ - Email
+ - Phone number
+ - Address
+ - Name
+- If I leave any of the fields blank or submit returns any validation errors, the form returns an error stating the specific field is required/what error happened.
+- After successful account creation, I want to be redirected to the restaurants page.
+
+As a user, when I click the “Log In” button, I want to see the login form.
+- The login form opens with two inputs for username/email and password, along with a “Log In” button.
+- After entering my credentials and clicking the “Log In” button, if the submission fails, I receive an error message stating “Incorrect Credentials.”
+- After successful login, I am redirected to the restaurants page, and the top right corner displays a profile button instead of “Log In” or “Log Out” 
+  buttons.
 
 ## Profile
 
