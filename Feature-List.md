@@ -1,5 +1,3 @@
-# UberEats Clone
-
 ## Restaurants
 
 - Users should be able to view all restaurants for delivery.
