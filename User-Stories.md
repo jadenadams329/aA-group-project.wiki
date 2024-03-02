@@ -72,6 +72,8 @@ As a logged-in user, I want the option to delete my account if needed.
 - If I cancel, the deletion process should be aborted, and I remain logged in.
 
 ## User Restaurants
+As a Logged in user, I want to be able to see a list of food categories with logos under the navigation bar.
+
 As a Logged in user, I want to be able to see all of the restaurants that I've created. (from the profile section directing to a specific page)
 
 As a Logged in user, I want to be able to create restaurants so that my restaurant can sell its menu items.
