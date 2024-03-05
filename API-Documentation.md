@@ -1,13 +1,77 @@
+
 ## Restaurants:
   *  Create Restaurant:
      * Method: POST
      * Path: `/restaurants`
+     * Request Body (JSON):
+
+            {
+                "name": "Delicious Bites",
+                "restaurant_type": "Italian",
+                "address": "123 Main Street",
+                "city": "Vista",
+                "state": "California",
+                "zip_code": 92081,
+                "owner_id": 101
+            }
+
+     * Response Body (Successful Creation):
+
+            {
+                "id": 1,
+                "name": "Delicious Bites",
+                "restaurant_type": "Italian",
+                "address": "123 Main Street",
+                "city": "Vista",
+                "state": "California",
+                "zip_code": 92081,
+                "owner_id": 101
+            }
+
   *  Get all Restaurants:
      * Method: GET
      * Path: `/restaurants`
+     * Response Body (200 OK):
+
+            [
+                {
+                    "id": 1,
+                    "name": "Delicious Bites",
+                    "restaurant_type": "Italian",
+                    "address": "123 Main Street",
+                    "city": "Vista",
+                    "state": "California",
+                    "zip_code": 92081,
+                    "owner_id": 101
+                },
+                {
+                    "id": 2,
+                    "name": "Tasty Grill",
+                    "restaurant_type": "American",
+                    "address": "456 Elm Avenue",
+                    "city": "Vista",
+                    "state": "California",
+                    "zip_code": 92083,
+                    "owner_id": 102
+                }
+                // ... other restaurants
+            ]
+
   *  Get Restaurant by ID:
      * Method: GET
      * Path: `/restaurants/{id}`
+     * Response Body (200 OK):
+
+            {
+                "id": 1,
+                "name": "Delicious Bites",
+                "restaurant_type": "Italian",
+                "address": "123 Main Street",
+                "city": "Vista",
+                "state": "California",
+                "zip_code": 92081,
+                "owner_id": 101
+            }
   *  Update Restaurant:
      * Method: PUT
      * Path: `/restaurants/{id}`
@@ -99,6 +163,3 @@
   *  Delete CartItem by id:
      * Method: DELETE
      * Path: `/cart-items/{id}`
-
-
-
