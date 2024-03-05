@@ -1,6 +1,6 @@
 
 ## Restaurants:
-  ###   Create Restaurant:
+  ### Create Restaurant:
      * Method: POST
      * Path: `/restaurants`
      * Request Body (JSON):
