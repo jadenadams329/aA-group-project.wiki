@@ -1,11 +1,104 @@
-## Users:
-  * Create User: POST /users
-  * Get User by ID: GET /users/{id}
-  * Update User: PUT /users/{id}
-  * Delete User: DELETE /users/{id}
-
 ## Restaurants:
-  *  Create Restaurant: POST /restaurants
-  *  Get Restaurant by ID: GET /restaurants/{id}
-  *  Update Restaurant: PUT /restaurants/{id}
-  *  Delete Restaurant: DELETE /restaurants/{id}
+  *  Create Restaurant:
+     * Method: POST
+     * Path: `/restaurants`
+  *  Get all Restaurants:
+     * Method: GET
+     * Path: `/restaurants`
+  *  Get Restaurant by ID:
+     * Method: GET
+     * Path: `/restaurants/{id}`
+  *  Update Restaurant:
+     * Method: PUT
+     * Path: `/restaurants/{id}`
+  *  Delete Restaurant:
+     * Method: DELETE
+     * Path: `/restaurants/{id}`
+
+## Reviews:
+*  Create Review by restaurant id:
+     * Method: POST
+     * Path: `/restaurants/{restaurantId}/reviews`
+  *  Get all Reviews for a restaurant by restaurant id:
+     * Method: GET
+     * Path: `/restaurants/{restaurantId}/reviews`
+  *  Get Review by id:
+     * Method: GET
+     * Path: `/reviews/{id}`
+  *  Update Review by Review id:
+     * Method: PUT
+     * Path: `/reviews/{id}`
+  *  Delete Review by Review id:
+     * Method: DELETE
+     * Path: `/reviews/{id}`
+
+## Menus:
+  *  Create restaurant Menu by restaurant id:
+     * Method: POST
+     * Path: `/restaurants/{restaurantId}/menus`
+  *  Get all Menu's for a restaurant by restaurant id:
+     * Method: GET
+     * Path: `/restaurants/{restaurantId}/menus`
+  *  Get Menu by menu id:
+     * Method: GET
+     * Path: `/menus/{id}`
+  *  Update Menu by menu id:
+     * Method: PUT
+     * Path: `/menus/{id}`
+  *  Delete Menu by menu id:
+     * Method: DELETE
+     * Path: `/menus/{id}`
+
+
+## MenuItems:
+  *  Create MenuItem by Menu id:
+     * Method: POST
+     * Path: `/menus/{menuId}/items`
+  *  Get MenuItems by Menu id:
+     * Method: GET
+     * Path: `/menus/{menuId}/items`
+  *  Get MenuItem by id:
+     * Method: GET
+     * Path: `/items/{id}`
+  *  Update MenuItem by menu id:
+     * Method: PUT
+     * Path: `/items/{id}`
+  *  Delete MenuItem by menu id:
+     * Method: DELETE
+     * Path: `/items/{id}`
+
+
+## Cart:
+*  Create Cart:
+     * Method: POST
+     * Path: `/cart`
+  *  Get Cart by id:
+     * Method: GET
+     * Path: `/cart/{id}`
+  *  Update Cart by id:
+     * Method: PUT
+     * Path: `/cart/{id}`
+  *  Delete CArt by id:
+     * Method: DELETE
+     * Path: `/cart/{id}`
+
+
+## CartItems:
+  *  Create CartItem by Cart id:
+     * Method: POST
+     * Path: `/cart/{cartId}/cart-items`
+  *  Get CartItems by Cart id:
+     * Method: GET
+     * Path: `/cart/{cartId}/cart-items`
+  *  Get CartItem by id:
+     * Method: GET
+     * Path: `/cart-items/{id}`
+  *  Update CartItem by id:
+     * Method: PUT
+     * Path: `/cart-items/{id}`
+  *  Delete CartItem by id:
+     * Method: DELETE
+     * Path: `/cart-items/{id}`
+
+
+
