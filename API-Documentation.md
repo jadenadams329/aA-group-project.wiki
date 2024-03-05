@@ -1,6 +1,6 @@
 
 ## Restaurants:
-  ### Create Restaurant:
+  * Create Restaurant:
      * Method: POST
      * Path: `/restaurants`
      * Request Body (JSON):
@@ -28,7 +28,7 @@
                 "owner_id": 101
             }
 
-  ###   Get all Restaurants:
+  * Get all Restaurants:
      * Method: GET
      * Path: `/restaurants`
      * Response Body (200 OK):
@@ -57,7 +57,7 @@
                 // ... other restaurants
             ]
 
-  ###   Get Restaurant by ID:
+  * Get Restaurant by ID:
      * Method: GET
      * Path: `/restaurants/{id}`
      * Response Body (200 OK):
@@ -72,10 +72,10 @@
                 "zip_code": 92081,
                 "owner_id": 101
             }
-  ###   Update Restaurant:
+  * Update Restaurant:
      * Method: PUT
      * Path: `/restaurants/{id}`
-  ###   Delete Restaurant:
+  * Delete Restaurant:
      * Method: DELETE
      * Path: `/restaurants/{id}`
 
