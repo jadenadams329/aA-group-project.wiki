@@ -22,7 +22,7 @@ Multiple Fields
 
 ![image](https://github.com/jadenadams329/aA-group-project/assets/134464620/b8daf3ce-a9dc-4f75-be9e-f0d2255d1ad7)
 
-# Main Page Once a User Signed In
+# Main Page Once User Signed In
 
 ![image](https://github.com/jadenadams329/aA-group-project/assets/134464620/243cc2f9-862e-47db-a04b-02ec3fd0f41c)
 
