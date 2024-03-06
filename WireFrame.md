@@ -2,6 +2,26 @@
 
 ![image](https://github.com/jadenadams329/aA-group-project/assets/134464620/fecc8dae-c026-40f6-a558-a3beb6ad53ba)
 
+# Login Form / Sign Up Form
+
+Login Form
+2 Fields
+- username/email
+- password
+
+Sign Up Form 
+Multiple Fields
+- username
+- email
+- address
+- city
+- state
+- zip
+- password
+- confirm password
+
+![image](https://github.com/jadenadams329/aA-group-project/assets/134464620/b8daf3ce-a9dc-4f75-be9e-f0d2255d1ad7)
+
 # Main Page Once a User Signed In
 
 ![image](https://github.com/jadenadams329/aA-group-project/assets/134464620/243cc2f9-862e-47db-a04b-02ec3fd0f41c)
