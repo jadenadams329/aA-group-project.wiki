@@ -86,6 +86,37 @@
   *  Get all Reviews for a restaurant by restaurant id:
      * Method: GET
      * Path: `/restaurants/{restaurantId}/reviews`
+     * Response Body (200 OK):
+     {
+       {
+         "id": 1,
+         "userId": 1,
+         "restaurant_id": 1,
+         "review": "This was an awesome restaurant!",
+         "stars": 5,
+         "createdAt": "2021-11-19 20:39:36",
+         "updatedAt": "2021-11-19 20:39:36" ,
+         "User": {
+                   "id": 1,
+                   "firstName": "Havin",
+                   "lastName": "Proud"
+                 }
+        },
+        {
+         "id": 2,
+         "userId": 2,
+         "restaurant_id": 1,
+         "review": "Bad Restaurant",
+         "stars": 1,
+         "createdAt": "2023-12-23 20:39:36",
+         "updatedAt": "2023-12-23 20:39:36" ,
+         "User": {
+                   "id": 2,
+                   "firstName": "Jaden",
+                   "lastName": "Adams"
+                 }
+        }
+     }
   *  Get Review by id:
      * Method: GET
      * Path: `/reviews/{id}`
