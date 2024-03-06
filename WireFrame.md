@@ -6,4 +6,15 @@
 
 ![image](https://github.com/jadenadams329/aA-group-project/assets/134464620/243cc2f9-862e-47db-a04b-02ec3fd0f41c)
 
+# User Profile
+
+![image](https://github.com/jadenadams329/aA-group-project/assets/134464620/969e091b-7df2-4f13-847a-1fc299ba3431)
+
+# Shopping Cart
+
+![image](https://github.com/jadenadams329/aA-group-project/assets/134464620/e4518adc-499f-4383-84f6-6c139a1e237f)
+
+# Checkout Page
+
+![image](https://github.com/jadenadams329/aA-group-project/assets/134464620/c4ce832d-7da5-434a-a9bb-d75bc26d753a)
 
