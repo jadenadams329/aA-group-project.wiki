@@ -28,7 +28,7 @@ Multiple Fields
 
 # User Profile (Edit)
 
-![image](https://github.com/jadenadams329/aA-group-project/assets/134464620/d2febc9a-64af-4015-ae75-74b601b7de2f)
+![image](https://github.com/jadenadams329/aA-group-project/assets/134464620/51d6732f-dfba-4847-a7e2-91d6c0f93069)
 
 # Shopping Cart
 
