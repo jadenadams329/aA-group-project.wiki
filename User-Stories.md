@@ -157,8 +157,6 @@ As a user, when I click on the cart button I should see a drop down that lists:
       * if I only have 1 of an item then when i press the "-" it will remove the item from my cart
       * when I press the "+" button or the up arrow button it will increment the number of that item by 1.
 
-* a textarea to place special instructions for the order
-  * if i click the text area for special delivery instructions it opens a modal with a textarea to enter instructions in, underneath that is the statement "You may be charged for extras" and, a save button at the bottom of the modal
 * a subtotal
 * a "checkout" button
   * when I press the "checkout" button I am brought to a page that shows my entire cart , my delivery address, any delivery instructions,an estimated delivery time-frame, a place to input my payment information, a place to add a tip to my order, and my final total with a "place order" button.
