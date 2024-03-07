@@ -7,7 +7,6 @@
 
             {
                 "name": "Delicious Bites",
-                "restaurant_type": "Italian",
                 "logo" : "img.url",
                 "address": "123 Main Street",
                 "city": "Vista",
@@ -21,7 +20,6 @@
             {
                 "id": 1,
                 "name": "Delicious Bites",
-                "restaurant_type": "Italian",
                 "logo" : "img.url",
                 "address": "123 Main Street",
                 "city": "Vista",
@@ -39,7 +37,6 @@
                 {
                     "id": 1,
                     "name": "Delicious Bites",
-                    "restaurant_type": "Italian",
                     "logo" : "img.url",
                     "address": "123 Main Street",
                     "city": "Vista",
@@ -50,7 +47,6 @@
                 {
                     "id": 2,
                     "name": "Tasty Grill",
-                    "restaurant_type": "American",
                     "logo" : "img.url",
                     "address": "456 Elm Avenue",
                     "city": "Vista",
@@ -69,7 +65,6 @@
             {
                 "id": 1,
                 "name": "Delicious Bites",
-                "restaurant_type": "Italian",
                 "logo" : "img.url",
                 "address": "123 Main Street",
                 "city": "Vista",
@@ -84,7 +79,6 @@
 
             {
                 "name": "Delicious Bites",
-                "restaurant_type": "Italian",
                 "logo" : "img.url",
                 "address": "123 Main Street",
                 "city": "Vista",
@@ -98,7 +92,6 @@
             {
                 "id": 1,
                 "name": "Delicious Bites",
-                "restaurant_type": "Italian",
                 "logo" : "img.url",
                 "address": "123 Main Street",
                 "city": "Vista",
@@ -306,7 +299,8 @@
                "name": "Classic Burger",
                "price": 9.99,
                "description": "Juicy beef patty with all the fixings",
-               "photo_url": "https://example.com/burger.jpg"
+               "photo_url": "https://example.com/burger.jpg",
+               "category" : "Pizza"
             }
      * Response Body:
 
@@ -316,6 +310,7 @@
                "price": 9.99,
                "description": "Juicy beef patty with all the fixings",
                "photo_url": "https://example.com/burger.jpg",
+               "category" : "Pizza",
                "menu_id": 42
             }
 
@@ -331,6 +326,7 @@
                   "price": 9.99,
                   "description": "Juicy beef patty with all the fixings",
                   "photo_url": "https://example.com/burger.jpg",
+                  "category" : "Pizza",
                   "menu_id": 42
                },
                {
@@ -339,6 +335,7 @@
                   "price": 7.49,
                   "description": "Fresh vegetables wrapped in a whole-grain tortilla",
                   "photo_url": "https://example.com/veggie-wrap.jpg",
+                  "category" : "Pizza",
                   "menu_id": 42
                }
                // ... other menu items
@@ -354,6 +351,7 @@
                "price": 9.99,
                "description": "Juicy beef patty with all the fixings",
                "photo_url": "https://example.com/burger.jpg",
+               "category" : "Pizza",
                "menu_id": 42
             }
   *  Update MenuItem by menu id:
@@ -366,6 +364,7 @@
                "price": 11.99,
                "description": "Premium burger with gourmet toppings",
                "photo_url": "https://example.com/deluxe-burger.jpg"
+               "category" : "Pizza"
             }
      * Response Body:
 
@@ -375,6 +374,7 @@
                "price": 11.99,
                "description": "Premium burger with gourmet toppings",
                "photo_url": "https://example.com/deluxe-burger.jpg",
+               "category" : "Pizza",
                "menu_id": 42
             }
   *  Delete MenuItem by menu id:
